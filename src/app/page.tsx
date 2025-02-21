@@ -1,101 +1,148 @@
-import Image from "next/image";
+'use client'
+
+import ReactLenis from "lenis/react";
+import Parallaximage from "./Parallaximage";
+
 
 export default function Home() {
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <ReactLenis root>
+    <div className="app overflow-hidden">
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      <section className=" font-mono hero">
+        <div className="">
+          <Parallaximage src="/portraits/portrait1.jpg" alt="Portrait" />
+          
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+
+        <div className="absolute top-[50%] left-[50%] transform -translate-x-1/2 -translate-y-1/2 w-[100vw] p-6 flex justify-between items-center z-2 ">
+          <p className="text-2xl ">Tour</p>
+          <p className="text-2xl ">Updates</p>
+          <p className="text-2xl ">Contact</p>
+          <p className="text-2xl ">Merch</p>
+        </div>
+
+      </section>
+
+      <section className="font-mono projects">
+
+        <div className="img">
+          <Parallaximage src="/portraits/portrait2.jpg" alt="Portrait" />
+        </div>
+
+        <div className="projects-brief">
+          <p>
+            Tommy's 2024 breakout track "Million Dollar Baby" climeb the global charts,
+            achieved multi-platform status, and gained over 1 billion streams on its first year.
+          </p>
+        </div>
+
+        <div className="col projects-cover">
+          <div className="img">
+            <Parallaximage src="/portraits/portrait13.jpg" alt="Portrait" />
+          </div>
+        </div>
+
+        <div className="col projects-list">
+          <div className="project">
+            <h1>
+              Million Dollar Baby
+            </h1>
+            <p>
+              Apple Music / Spotify / YouTube
+            </p>
+          </div>
+
+          <div className="project">
+            <h1>
+              Devil is a lie
+            </h1>
+            <p>
+              Apple Music / Spotify / YouTube
+            </p>
+          </div>
+          
+          <div className="project">
+            <h1>
+              Last Nite
+            </h1>
+            <p>
+              Apple Music / Spotify / YouTube
+            </p>
+          </div>
+          
+          <div className="project">
+            <h1>
+              Actin Up
+            </h1>
+            <p>
+              Apple Music / Spotify / YouTube
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section className=" font-mono about">
+
+        <div className="col intro">
+          <p>Introduction</p>
+          <p>With minimal established commercial history prior, Richman revealed snippets of the song on TikTok. Building on the teasers' popularity, "Million Dollar Baby" garnered immediate commercial success upon its April release, becoming Richman's breakthrough hit. "Million Dollar Baby" debuted and peaked at number two on the Billboard Hot 100. </p>
+        </div>
+
+        <div className="col portrait">
+
+          <div className="protrait-container">
+            <div className="img">
+              <Parallaximage src="/portraits/portrait3.jpg" alt="Portrait" />
+            </div>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section className="banner font-mono">
+        <div className="img">
+          <Parallaximage src="portraits/portrait10.jpg" alt="Portrait" />
+        </div>
+
+        <div className="banner-copy">
+          <p>Be the</p>
+          <h1>First to know</h1>
+          <p>What's coming up in 2025?</p>
+          <button className="p-1">Join the hood</button>
+        </div>
+
+      </section>
+
+      <section className="footer">
+
+        <div className="col font-mono">
+          <p>Instagram / Tiktok / X</p>
+          <div className="font-mono footer-links">
+            <p>Menu</p>
+            <h1>Tour</h1>
+            <h1>Updates</h1>
+            <h1>Merch</h1>
+            <h1>Contact</h1>
+          </div>
+          <p className="font-mono">&copy; Designd by Paruntapa</p>
+        </div>
+
+        {/* <div className="col">
+          <p className="font-mono text-right  ">Join the Newsletter <button className="p-1">Subscribe, its FREE!</button></p>
+        </div> */}
+
+        <div className="shop">
+          <div className="img">
+            <Parallaximage src="https://cdn.prod.website-files.com/6641a411cf250cf6a0c9e716/670b221882af6494339aaf1d_66debf0f12d599ecf9c2ded3_Bendito_Mockup-MT-Vinyl-04-small.jpg" alt="Portrait" />
+          </div>
+        </div>
+
+      </section>
     </div>
+    </ReactLenis>
   );
 }
